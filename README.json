@@ -21,7 +21,7 @@
                 "open_issues": 45,
                 "owner": "deepseek-ai",
                 "repo": "DeepSeek-R1",
-                "stars": 92055,
+                "stars": 92063,
                 "topics": []
               },
               "first_seen": "2026-08-28T20:26:04.660Z"
@@ -136,7 +136,7 @@
                 "language": "Python",
                 "license": "Apache-2.0",
                 "last_commit": "2026-11-25T23:36:40Z",
-                "open_issues": 211,
+                "open_issues": 212,
                 "owner": "rllm-org",
                 "repo": "rllm",
                 "stars": 5936,
@@ -224,7 +224,7 @@
                 "open_issues": 11,
                 "owner": "deepseek-ai",
                 "repo": "DeepSeek-Math-V2",
-                "stars": 1628,
+                "stars": 1629,
                 "topics": []
               },
               "first_seen": "2026-08-28T20:26:04.660Z"
@@ -404,10 +404,10 @@
                 "language": "Python",
                 "license": "Apache-2.0",
                 "last_commit": "2026-11-27T01:39:15Z",
-                "open_issues": 440,
+                "open_issues": 444,
                 "owner": "OpenRLHF",
                 "repo": "OpenRLHF",
-                "stars": 10188,
+                "stars": 10190,
                 "topics": [
                   "large-language-models",
                   "proximal-policy-optimization",
@@ -493,7 +493,7 @@
                 "open_issues": 38,
                 "owner": "microsoft",
                 "repo": "rStar",
-                "stars": 1436,
+                "stars": 1435,
                 "topics": []
               },
               "first_seen": "2026-08-28T20:26:04.660Z"
@@ -543,10 +543,10 @@
                 "language": "Python",
                 "license": "MIT",
                 "last_commit": "2025-08-28T03:24:37Z",
-                "open_issues": 349,
+                "open_issues": 351,
                 "owner": "deepseek-ai",
                 "repo": "DeepSeek-V3",
-                "stars": 104930,
+                "stars": 104943,
                 "topics": []
               },
               "first_seen": "2026-08-28T20:26:04.660Z"
@@ -576,11 +576,11 @@
                 "id": 934553284,
                 "language": "Python",
                 "license": "Apache-2.0",
-                "last_commit": "2026-11-28T15:53:07Z",
-                "open_issues": 292,
+                "last_commit": "2026-11-29T12:22:00Z",
+                "open_issues": 294,
                 "owner": "PrimeIntellect-ai",
                 "repo": "prime-rl",
-                "stars": 2283,
+                "stars": 2282,
                 "topics": []
               },
               "first_seen": "2026-08-28T20:26:04.660Z"
@@ -626,7 +626,7 @@
                 "open_issues": 38,
                 "owner": "microsoft",
                 "repo": "rStar",
-                "stars": 1436,
+                "stars": 1435,
                 "topics": []
               },
               "first_seen": "2026-08-28T20:26:04.660Z"
@@ -644,10 +644,10 @@
                 "language": "Python",
                 "license": "Apache-2.0",
                 "last_commit": "2026-11-28T02:48:32Z",
-                "open_issues": 1575,
+                "open_issues": 1592,
                 "owner": "verl-project",
                 "repo": "verl",
-                "stars": 24385,
+                "stars": 24397,
                 "topics": []
               },
               "first_seen": "2026-08-28T20:26:04.660Z"
@@ -665,10 +665,10 @@
                 "language": "Python",
                 "license": "Apache-2.0",
                 "last_commit": "2026-11-28T09:34:37Z",
-                "open_issues": 276,
+                "open_issues": 279,
                 "owner": "huggingface",
                 "repo": "trl",
-                "stars": 19852,
+                "stars": 19860,
                 "topics": []
               },
               "first_seen": "2026-08-28T20:26:04.660Z"
@@ -720,7 +720,7 @@
                 "open_issues": 101,
                 "owner": "huggingface",
                 "repo": "alignment-handbook",
-                "stars": 5727,
+                "stars": 5728,
                 "topics": [
                   "llm",
                   "rlhf",
@@ -739,7 +739,7 @@
     }
   ],
   "metadata": {
-    "last_updated": "2026-11-28T17:12:33.564Z",
+    "last_updated": "2026-11-29T17:12:37.863Z",
     "original_repository_info": {
       "archived": false,
       "description": "An opinionated atlas of model post-training across modalities: RL, rewards, alignment, distillation, adaptation, agents, and their connections.",

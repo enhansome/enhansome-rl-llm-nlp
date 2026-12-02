@@ -21,7 +21,7 @@
                 "open_issues": 45,
                 "owner": "deepseek-ai",
                 "repo": "DeepSeek-R1",
-                "stars": 92055,
+                "stars": 92052,
                 "topics": []
               },
               "first_seen": "2026-08-28T20:26:04.660Z"
@@ -135,8 +135,8 @@
                 "id": 922406522,
                 "language": "Python",
                 "license": "Apache-2.0",
-                "last_commit": "2026-11-25T23:36:40Z",
-                "open_issues": 213,
+                "last_commit": "2026-12-01T23:56:40Z",
+                "open_issues": 214,
                 "owner": "rllm-org",
                 "repo": "rllm",
                 "stars": 5936,
@@ -252,7 +252,7 @@
                 "open_issues": 71,
                 "owner": "langfengQ",
                 "repo": "verl-agent",
-                "stars": 2461,
+                "stars": 2463,
                 "topics": [
                   "agent-framework",
                   "deepseek-r1",
@@ -360,7 +360,7 @@
                 "open_issues": 33,
                 "owner": "MiniMax-AI",
                 "repo": "MiniMax-M1",
-                "stars": 3183,
+                "stars": 3184,
                 "topics": [
                   "large-language-models",
                   "llm",
@@ -404,10 +404,10 @@
                 "language": "Python",
                 "license": "Apache-2.0",
                 "last_commit": "2026-11-27T01:39:15Z",
-                "open_issues": 457,
+                "open_issues": 459,
                 "owner": "OpenRLHF",
                 "repo": "OpenRLHF",
-                "stars": 10191,
+                "stars": 10193,
                 "topics": [
                   "large-language-models",
                   "proximal-policy-optimization",
@@ -472,7 +472,7 @@
                 "open_issues": 24,
                 "owner": "zhentingqi",
                 "repo": "rStar",
-                "stars": 964,
+                "stars": 965,
                 "topics": []
               },
               "first_seen": "2026-08-28T20:26:04.660Z"
@@ -514,7 +514,7 @@
                 "open_issues": 10,
                 "owner": "PRIME-RL",
                 "repo": "PRIME",
-                "stars": 1870,
+                "stars": 1872,
                 "topics": [
                   "llm",
                   "reasoning",
@@ -543,10 +543,10 @@
                 "language": "Python",
                 "license": "MIT",
                 "last_commit": "2025-08-28T03:24:37Z",
-                "open_issues": 351,
+                "open_issues": 352,
                 "owner": "deepseek-ai",
                 "repo": "DeepSeek-V3",
-                "stars": 104944,
+                "stars": 104948,
                 "topics": []
               },
               "first_seen": "2026-08-28T20:26:04.660Z"
@@ -576,11 +576,11 @@
                 "id": 934553284,
                 "language": "Python",
                 "license": "Apache-2.0",
-                "last_commit": "2026-11-30T21:07:09Z",
-                "open_issues": 302,
+                "last_commit": "2026-12-02T06:03:02Z",
+                "open_issues": 305,
                 "owner": "PrimeIntellect-ai",
                 "repo": "prime-rl",
-                "stars": 2286,
+                "stars": 2288,
                 "topics": []
               },
               "first_seen": "2026-08-28T20:26:04.660Z"
@@ -601,7 +601,7 @@
                 "open_issues": 10,
                 "owner": "PRIME-RL",
                 "repo": "PRIME",
-                "stars": 1870,
+                "stars": 1872,
                 "topics": [
                   "llm",
                   "reasoning",
@@ -643,11 +643,11 @@
                 "id": 881221486,
                 "language": "Python",
                 "license": "Apache-2.0",
-                "last_commit": "2026-11-30T12:29:58Z",
-                "open_issues": 1583,
+                "last_commit": "2026-12-02T05:18:40Z",
+                "open_issues": 1588,
                 "owner": "verl-project",
                 "repo": "verl",
-                "stars": 24416,
+                "stars": 24429,
                 "topics": []
               },
               "first_seen": "2026-08-28T20:26:04.660Z"
@@ -664,11 +664,11 @@
                 "id": 250510075,
                 "language": "Python",
                 "license": "Apache-2.0",
-                "last_commit": "2026-11-30T21:39:33Z",
-                "open_issues": 291,
+                "last_commit": "2026-12-02T05:42:23Z",
+                "open_issues": 277,
                 "owner": "huggingface",
                 "repo": "trl",
-                "stars": 19868,
+                "stars": 19887,
                 "topics": []
               },
               "first_seen": "2026-08-28T20:26:04.660Z"
@@ -689,7 +689,7 @@
                 "open_issues": 53,
                 "owner": "allenai",
                 "repo": "RL4LMs",
-                "stars": 2399,
+                "stars": 2400,
                 "topics": [
                   "dialogue-generation",
                   "language-modeling",
@@ -720,7 +720,7 @@
                 "open_issues": 101,
                 "owner": "huggingface",
                 "repo": "alignment-handbook",
-                "stars": 5726,
+                "stars": 5727,
                 "topics": [
                   "llm",
                   "rlhf",
@@ -739,7 +739,7 @@
     }
   ],
   "metadata": {
-    "last_updated": "2026-11-30T21:41:52.445Z",
+    "last_updated": "2026-12-02T06:12:04.764Z",
     "original_repository_info": {
       "archived": false,
       "description": "An opinionated atlas of model post-training across modalities: RL, rewards, alignment, distillation, adaptation, agents, and their connections.",
@@ -748,10 +748,10 @@
       "language": "Python",
       "license": "Apache-2.0",
       "last_commit": "2026-11-03T08:08:07Z",
-      "open_issues": 0,
+      "open_issues": 1,
       "owner": "hscspring",
       "repo": "post-training-atlas",
-      "stars": 80,
+      "stars": 81,
       "topics": [
         "agentic-rl",
         "alignment",

@@ -21,7 +21,7 @@
                 "open_issues": 45,
                 "owner": "deepseek-ai",
                 "repo": "DeepSeek-R1",
-                "stars": 92052,
+                "stars": 92059,
                 "topics": []
               },
               "first_seen": "2026-08-28T20:26:04.660Z"
@@ -136,7 +136,7 @@
                 "language": "Python",
                 "license": "Apache-2.0",
                 "last_commit": "2026-12-01T23:56:40Z",
-                "open_issues": 214,
+                "open_issues": 216,
                 "owner": "rllm-org",
                 "repo": "rllm",
                 "stars": 5936,
@@ -252,7 +252,7 @@
                 "open_issues": 71,
                 "owner": "langfengQ",
                 "repo": "verl-agent",
-                "stars": 2463,
+                "stars": 2466,
                 "topics": [
                   "agent-framework",
                   "deepseek-r1",
@@ -334,7 +334,7 @@
                 "open_issues": 9,
                 "owner": "sail-sg",
                 "repo": "understand-r1-zero",
-                "stars": 1289,
+                "stars": 1291,
                 "topics": [
                   "llm",
                   "r1-zero",
@@ -360,7 +360,7 @@
                 "open_issues": 33,
                 "owner": "MiniMax-AI",
                 "repo": "MiniMax-M1",
-                "stars": 3184,
+                "stars": 3182,
                 "topics": [
                   "large-language-models",
                   "llm",
@@ -404,10 +404,10 @@
                 "language": "Python",
                 "license": "Apache-2.0",
                 "last_commit": "2026-11-27T01:39:15Z",
-                "open_issues": 459,
+                "open_issues": 460,
                 "owner": "OpenRLHF",
                 "repo": "OpenRLHF",
-                "stars": 10193,
+                "stars": 10199,
                 "topics": [
                   "large-language-models",
                   "proximal-policy-optimization",
@@ -543,10 +543,10 @@
                 "language": "Python",
                 "license": "MIT",
                 "last_commit": "2025-08-28T03:24:37Z",
-                "open_issues": 352,
+                "open_issues": 355,
                 "owner": "deepseek-ai",
                 "repo": "DeepSeek-V3",
-                "stars": 104948,
+                "stars": 104958,
                 "topics": []
               },
               "first_seen": "2026-08-28T20:26:04.660Z"
@@ -576,11 +576,11 @@
                 "id": 934553284,
                 "language": "Python",
                 "license": "Apache-2.0",
-                "last_commit": "2026-12-02T06:03:02Z",
-                "open_issues": 305,
+                "last_commit": "2026-12-03T10:43:35Z",
+                "open_issues": 328,
                 "owner": "PrimeIntellect-ai",
                 "repo": "prime-rl",
-                "stars": 2288,
+                "stars": 2289,
                 "topics": []
               },
               "first_seen": "2026-08-28T20:26:04.660Z"
@@ -643,11 +643,11 @@
                 "id": 881221486,
                 "language": "Python",
                 "license": "Apache-2.0",
-                "last_commit": "2026-12-02T05:18:40Z",
-                "open_issues": 1588,
+                "last_commit": "2026-12-03T09:45:40Z",
+                "open_issues": 1605,
                 "owner": "verl-project",
                 "repo": "verl",
-                "stars": 24429,
+                "stars": 24443,
                 "topics": []
               },
               "first_seen": "2026-08-28T20:26:04.660Z"
@@ -664,11 +664,11 @@
                 "id": 250510075,
                 "language": "Python",
                 "license": "Apache-2.0",
-                "last_commit": "2026-12-02T05:42:23Z",
-                "open_issues": 277,
+                "last_commit": "2026-12-03T10:13:35Z",
+                "open_issues": 274,
                 "owner": "huggingface",
                 "repo": "trl",
-                "stars": 19887,
+                "stars": 19892,
                 "topics": []
               },
               "first_seen": "2026-08-28T20:26:04.660Z"
@@ -739,7 +739,7 @@
     }
   ],
   "metadata": {
-    "last_updated": "2026-12-02T06:12:04.764Z",
+    "last_updated": "2026-12-03T10:43:44.654Z",
     "original_repository_info": {
       "archived": false,
       "description": "An opinionated atlas of model post-training across modalities: RL, rewards, alignment, distillation, adaptation, agents, and their connections.",
